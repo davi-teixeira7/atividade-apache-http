@@ -1,0 +1,4 @@
+AuthName "Acesso restrito. Digite o login e a senha."
+AuthType Basic
+AuthUserFile /home/davi/public_html/privado/.users
+require valid-user
